@@ -22,6 +22,7 @@
   "homepage": "https://huggingface.co/docs/inference-providers",
   "license": "MIT",
   "icon": "huggingface",
+  "brand_color": "#FFD21E",
   "tags": [
     "huggingface",
     "inference-providers",
