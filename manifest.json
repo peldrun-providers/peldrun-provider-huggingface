@@ -4,7 +4,7 @@
   "id": "huggingface",
   "name": "Hugging Face Inference Providers",
   "display_name": "Hugging Face",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Hugging Face Inference Providers route chat completions and text-to-image generation across 15+ inference providers (Together, Groq, Cerebras, Fal AI, Nscale, HF Inference, and more) through a single OpenAI-compatible endpoint. One token, one router, one bill.",
   "api_contract": "peldrun.llm.provider.v1",
   "transport": "native",
